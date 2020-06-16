@@ -1,3 +1,4 @@
+# Users Table
 
 | **Name **           | **Datatype** | **Details **                                 |
 |-----------------|----------|------------------------------------------|
@@ -16,6 +17,7 @@
 | created_at      | datetime | null: false                              |
 | updated_at      | datetime | null: false                              |
 
+#Boards Table
 
 | Name            | Datatype | Details                                  |
 |-----------------|----------|------------------------------------------|
