@@ -17,7 +17,7 @@
 | created_at      | datetime | null: false                              |
 | updated_at      | datetime | null: false                              |
 
-# Racks (Boards) Table
+# Racks Table (Boards)
 
 | Name            | Datatype | Details                                  |
 |-----------------|----------|------------------------------------------|
@@ -36,7 +36,7 @@
 | created_at      | datetime | null: false                              |
 | updated_at      | datetime | null: false                              |
 
-# Tin (Pin) Tables
+# Tins Table (Pins)
 
 | Name            | Datatype | Details                                  |
 |-----------------|----------|------------------------------------------|
