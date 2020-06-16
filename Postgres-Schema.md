@@ -1,6 +1,6 @@
 # Users Table
 
-| **Name **           | **Datatype** | **Details **                                 |
+|   Name          | Datatype | Details                                  |
 |-----------------|----------|------------------------------------------|
 | id              | integer  | null: false, primary key                 |
 | username        | string   | null: false, uniqueness: true, add_index |
