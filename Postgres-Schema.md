@@ -22,7 +22,7 @@
 | Name            | Datatype | Details                                  |
 |-----------------|----------|------------------------------------------|
 | id              | integer  | null: false, primary key                 |
-| username        | string   | null: false, uniqueness: true, add_index |
+| user_id         | integer  | null: false, foreign_key, add_index      |
 | first_name      | string   | null: false                              |
 | last_name       | string   | null: false, add_index                   |
 | email           | string   | null: false, uniqueness: true, add_index |
