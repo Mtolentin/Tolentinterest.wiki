@@ -17,7 +17,7 @@
 | created_at      | datetime | null: false                              |
 | updated_at      | datetime | null: false                              |
 
-#Boards Table
+# Boards Table
 
 | Name            | Datatype | Details                                  |
 |-----------------|----------|------------------------------------------|
