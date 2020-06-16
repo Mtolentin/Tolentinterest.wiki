@@ -40,3 +40,13 @@
 | link            | string   | null: false                              |
 | created_at      | datetime | null: false                              |
 | updated_at      | datetime | null: false                              |
+
+# Canns Table (Followings)
+
+| Column Name | Datatype | Details                             |
+|-------------|----------|-------------------------------------|
+| id          | integer  | null: false, primary key            |
+| canner_id   | integer  | null: false, foreign_key, add_index |
+| canned_id   | integer  | null: false, foreign_key, add_index |
+| created_at  | datetime | null: false                         |
+| updated_at  | datetime | null: false                         |
