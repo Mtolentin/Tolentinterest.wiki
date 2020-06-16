@@ -50,3 +50,14 @@
 | canned_id   | integer  | null: false, foreign_key, add_index |
 | created_at  | datetime | null: false                         |
 | updated_at  | datetime | null: false                         |
+
+# Labels Table (Comments)
+
+| Column Name | Datatype | Details                             |
+|-------------|----------|-------------------------------------|
+| id          | integer  | null: false, primary key            |
+| user_id     | integer  | null: false, foreign_key, add_index |
+| tin_id      | integer  | null: false, foreign_key, add_index |
+| comment     | text     | null: false                         |
+| created_at  | datetime | null: false                         |
+| updated_at  | datetime | null: false                         |
