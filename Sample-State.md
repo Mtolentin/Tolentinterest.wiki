@@ -1,8 +1,8 @@
 ```javascript
 {
-    entities {
-        users{ },
-        posts{ }
+    entities: {
+        users: { },
+        posts: { }
     }
 }
 
