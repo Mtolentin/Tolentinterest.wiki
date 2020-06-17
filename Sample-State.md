@@ -6,7 +6,7 @@
                 id: 1,
                 username: "Zigid1",
                 session_token: "*#*#*#*",
-                racks: [4, 12],
+                racks: [1, 12],
                 canner: [2, 3],
                 canned: [5, 6]
             }
@@ -14,7 +14,7 @@
                 id: 2,
                 username: "Meggie",
                 session_token: "-=-=-=-=-",
-                racks: [1, 10],
+                racks: [4, 10],
                 canner: [4, 6],
                 canned: [7, 9]
             }
@@ -24,10 +24,50 @@
                 session_token: "/\/\/\/\/",
                 racks: [4, 12],
                 canner: [2, 3],
-                canned: [5, 6, 11]
+                canned: [6, 8, 11]
             }
         }
-        Racks: { }
+        racks: {
+            1: {
+                id: 1,
+                about: "My most favorite things",
+                private: false,
+                tins: [4, 8, 23, 85]
+            }
+            2: {
+                id: 2,
+                about: "Party Ideas",
+                private: true,
+                tins: [2, 7, 23, 31]
+            }
+        }
+        tins: {
+            4: {
+                id: 4,
+                title: "The Midnight Site",
+                about: "From the creators of the Best Club",
+                link: "www.whoismyson.com",
+            }
+            12: {
+                id: 12,
+                title: "Dice's Strategy",
+                about: "For those looking to get back into the game. Join now!",
+                link: "www.frogsanddice.com",
+            }
+        }
+        ui: {
+            loading: false,
+            browser: Safari
+        }
+        errors: {
+            login: "Invalid credentials!",
+            form: "Please review your submission and try again!",
+            blanks: "This entry cannot be blank.",
+        }
+        session: {
+            currentUser: 1,
+            session_token: "*#*#*#"
+        }
     }
 }
 
