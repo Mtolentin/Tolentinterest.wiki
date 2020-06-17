@@ -15,14 +15,14 @@
                 username: "Meggie",
                 session_token: "-=-=-=-=-",
                 racks: [4, 10],
-                canner: [4, 6],
+                canner: [14, 6],
                 canned: [7, 9]
             }
             3: {
                 id: 3,
                 username: "Peggie",
                 session_token: "/\/\/\/\/",
-                racks: [4, 12],
+                racks: [9, 12],
                 canner: [2, 3],
                 canned: [6, 8, 11]
             }
