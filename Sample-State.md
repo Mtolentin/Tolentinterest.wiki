@@ -57,7 +57,7 @@
         }
         ui: {
             loading: false,
-            browser: Safari
+            browser: safari
         }
         errors: {
             login: "Invalid credentials!",
