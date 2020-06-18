@@ -1,9 +1,8 @@
-### HTML
+# HTML
 * GET /                   to: StaticPagesController#root
 
 
-
-### API Endpoints
+# API Endpoints
 ## Users
 * GET  /api/users/:id     Shows a user's profile and racks
 * POST /api/users         Create a new user
