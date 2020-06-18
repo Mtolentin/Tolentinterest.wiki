@@ -1,6 +1,8 @@
 ### HTML
 * GET /                   to: StaticPagesController#root
 
+
+
 ### API Endpoints
 ## Users
 * GET  /api/users/:id     Shows a user's profile and racks
