@@ -26,5 +26,5 @@
 ## Canns
 * POST /api/users/canns   Canns (follows) a user
 * DELETE /api/users/canns Uncanns a user
-* POST /api/racks/canns   Canns a rack
+* POST /api/racks/canns   Canns a board
 * DELETE /api/racks/canns Uncanns a user  
