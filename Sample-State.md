@@ -27,7 +27,7 @@
                 canned: [6, 8, 11]
             }
         }
-        racks: {
+        shelves: {
             1: {
                 id: 1,
                 about: "My most favorite things",
