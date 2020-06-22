@@ -11,11 +11,11 @@
 * POST /api/session       Logs in a user
 * DELETE /api/session     Logs out a user
 
-## Racks
-* GET /api/racks/:id      Shows a rack
-* POST /api/racks         Create a new rack
-* PATCH /api/racks/:id    Edit a rack
-* DELETE /api/boards/:id  Deletes a rack
+## Shelves
+* GET /api/Shelves/:id     Shows a shelf
+* POST /api/Shelves        Create a new shelf
+* PATCH /api/Shelves/:id   Edit a shelf
+* DELETE /api/Shelves/:id  Deletes a shelf
 
 ## Tins
 * GET /api/tins/:id       Returns a tin
