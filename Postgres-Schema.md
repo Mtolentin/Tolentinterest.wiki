@@ -17,14 +17,14 @@
 | created_at      | datetime | null: false                              |
 | updated_at      | datetime | null: false                              |
 
-# Racks Table (Boards)
+# Shelves Table (Boards)
 
 | **Name**            | **Datatype** | **Details**                                  |
 |-----------------|----------|------------------------------------------|
 | id              | integer  | null: false, primary key                 |
 | user_id         | integer  | null: false, foreign_key, add_index      |
 | name            | string   | null: false                              |
-| about           | text     | The rack's description                   |
+| about           | text     | The board's description                  |
 | private         | boolean  | Bonus attribute                          |
 | created_at      | datetime | null: false                              |
 | updated_at      | datetime | null: false                              |
