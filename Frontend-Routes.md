@@ -14,16 +14,16 @@
 # /users/:id
   * User's Profile
   * RackIndex of User
-    * TinItem of Rack
+    * TinItem of Shelf
 
-# /racks/:new
-  * RackForm for new Rack
+# /shelves/:new
+  * ShelfForm for new Shelf
 
-# /racks/:id
-  * Show a Rack
+# /shelves/:id
+  * Show a shelf
 
-# /board/:id/edit
-  * Edit a Rack
+# /shelves/:id/edit
+  * Edit a shelf
 
 # /tins/new
   * TinForm to create a new Tin
