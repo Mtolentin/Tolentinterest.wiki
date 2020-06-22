@@ -4,7 +4,7 @@
 
 # API Endpoints
 ## Users
-* GET  /api/users/:id     Shows a user's profile and racks
+* GET  /api/users/:id     Shows a user's profile and shelves
 * POST /api/users         Create a new user
 
 ## Session
