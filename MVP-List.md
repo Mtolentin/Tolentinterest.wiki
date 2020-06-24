@@ -18,15 +18,13 @@
 
 ### 5. Canns (Follows) Feature (6/28-6/29, 2 days)
 * Users can follow Shelves and other Users
-* 
 
 ##  6. Discover Feed Feature (6/29-7/1, 3 days)
 * Logged in user sees customized home page
 * Pixel Perfect Styling with CSS Transitions
+* Users can save Tins to their own boards
 
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
-## 7. Production README
+## 7. Production README (7/2, 0.5 days)
 
 ##     Bonus Features:
 * Notifications
