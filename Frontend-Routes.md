@@ -8,7 +8,7 @@ The Site components are organized according to the following:
     * `'Main'`
     * `Footer` (Bonus)
 
-The following routes from `/frontend/components/app.jsx` will render components in 'Main'
+The following routes from `/frontend/components/app.jsx` will render components in `'Main'`:
 
 * `/`
   * `NewSessionForm`
