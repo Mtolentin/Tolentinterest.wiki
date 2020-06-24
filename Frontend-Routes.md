@@ -1,32 +1,39 @@
-# Root
-  * Main Window
+### Frontend Routes
+
+The Site components are organized according to the following:
+
+* Root
+  * App
     * NavBar
-    * "The Universe"
-    * Footer (Widget icons?)
+    * 'Main'
+    * Footer (Bonus)
 
-# /
-  * NewSession Login Form
+The following routes from `/frontend/components/app.jsx` will render components in 'Main'
 
-# /feed
-  * TinIndex
-    * TinIndexItem
+* `/`
+  * `NewSessionForm`
 
-# /users/:id
-  * User's Profile
-  * RackIndex of User
-    * TinItem of Shelf
+* `/feed`
+  * `FeedIndex`
+    * `FeedIndexItem`
 
-# /shelves/:new
-  * ShelfForm for new Shelf
+* `/users/:id`
+  * `ProfileComponent`
+  * `ShelvesIndex`
+    * `ShelfComponent`
 
-# /shelves/:id
-  * Show a shelf
+* `/shelves/:new`
+  * `ShelfForm`
 
-# /shelves/:id/edit
-  * Edit a shelf
+* `/shelves/:id`
+  * `ShelfComponent`
+    * `ShelfIndexItem`
 
-# /tins/new
-  * TinForm to create a new Tin
+* `/shelves/:id/edit`
+  * `ShelfForm`
 
-# /tins/:id
-  * Show a Tin 
+* `/tins/new`
+  * `TinForm`
+
+* `/tins/:id`
+  * `TinShow` 
