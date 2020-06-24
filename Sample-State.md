@@ -13,10 +13,14 @@
         shelves: {
             1: {
                 id: 1,
+                name: "The coolest shelf",
+                about: "What you would consider the Top Shelf.",
                 tins: [4, 8, 23, 85]
             }
             2: {
                 id: 2,
+                name: "Other things to consider.",
+                about: "Just an extra shelf to fix.",
                 tins: [2, 7, 23, 31]
             }
         }
