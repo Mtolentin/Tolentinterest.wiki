@@ -53,7 +53,7 @@
 | created_at      | datetime | not null                                 |
 | updated_at      | datetime | not null                                 |
 
-* `tin_id` references 'tins'
+* `tin_id` references `tins`
 * index on `tin_id`
 * `shelf_id` references `shelves`
 * index on `shelf_id`
@@ -71,5 +71,5 @@
 
 * `canner_id` references `users`
 * index on `canner_id`
-* `canned_id` references `users` and `shelves`
+* `canned_id` references `users` and `shelves` by `canned_type`
 * index on `canned_id`
