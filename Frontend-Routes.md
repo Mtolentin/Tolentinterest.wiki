@@ -2,11 +2,11 @@
 
 The Site components are organized according to the following:
 
-* Root
-  * App
-    * NavBar
-    * 'Main'
-    * Footer (Bonus)
+* `Root`
+  * `App`
+    * `NavBar`
+    * `'Main'`
+    * `Footer` (Bonus)
 
 The following routes from `/frontend/components/app.jsx` will render components in 'Main'
 
