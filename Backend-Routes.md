@@ -1,30 +1,29 @@
 # HTML
-* GET /                   to: StaticPagesController#root
-
+* `GET /` `StaticPagesController#root`
 
 # API Endpoints
-## Users
-* GET  /api/users/:id     Shows a user's profile and shelves
-* POST /api/users         Create a new user
+## `Users`
+* `GET  /api/users/:id`     Shows a user's profile and shelves
+* `POST /api/users`         Create a new user
 
-## Session
-* POST /api/session       Logs in a user
-* DELETE /api/session     Logs out a user
+## `Session`
+* `POST /api/session`       Logs in a user
+* `DELETE /api/session`     Logs out a user
 
-## Shelves
-* GET /api/Shelves/:id     Shows a shelf
-* POST /api/Shelves        Create a new shelf
-* PATCH /api/Shelves/:id   Edit a shelf
-* DELETE /api/Shelves/:id  Deletes a shelf
+## `Shelves`
+* `GET /api/Shelves/:id`     Shows a shelf
+* `POST /api/Shelves`        Create a new shelf
+* `PATCH /api/Shelves/:id`   Edit a shelf
+* `DELETE /api/Shelves/:id`  Deletes a shelf
 
 ## Tins
-* GET /api/tins/:id       Returns a tin
-* POST /api/tins          Creates a tin
-* DELETE /api/tins/:id    Removes a tin
-* PATCH /api/tins/:id     Edits a tin
+* `GET /api/tins/:id`       Returns a tin
+* `POST /api/tins`          Creates a tin
+* `DELETE /api/tins/:id`    Removes a tin
+* `PATCH /api/tins/:id`     Edits a tin
 
 ## Canns
-* POST /api/users/canns   Canns (follows) a user
-* DELETE /api/users/canns Uncanns a user
-* POST /api/boards/canns   Canns a board
-* DELETE /api/boards/canns Uncanns a board  
+* `POST /api/users/canns`   Canns (follows) a user
+* `DELETE /api/users/canns` Uncanns a user
+* `POST /api/boards/canns`   Canns a board
+* `DELETE /api/boards/canns` Uncanns a board  
