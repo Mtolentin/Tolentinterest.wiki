@@ -1,5 +1,7 @@
 Welcome to the Tolentinterest wiki!
 
+[Come try the Live Demo!](https://tolentinterest.herokuapp.com/#/)
+
 Tolentinterest is a website inspired by Pinterest that hopes to recreate the feel and experience of the latter while providing some special features of its own. Please take a look around and check out its progress!
 <br/>
 # Tolentinterest Design Documents
